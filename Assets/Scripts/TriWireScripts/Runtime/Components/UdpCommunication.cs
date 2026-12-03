@@ -9,7 +9,7 @@ namespace TriWire
     public sealed class UdpDestination
     {
         public string address = "127.0.0.1";
-        [Range(1, 65535)] public int port = 19000;
+        [Range(1, 65535)] public int port = 19005;
         public bool reliable;
     }
 
