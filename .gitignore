@@ -1,0 +1,35 @@
+# Unity 生成目录（可随时重新生成，勿提交）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+.utmp/
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 崩溃报告
+sysinfo.txt
+crashlytics-build.properties
