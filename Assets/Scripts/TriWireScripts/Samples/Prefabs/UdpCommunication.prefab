@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5329853614783867489
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5521222520890247813}
+  - component: {fileID: 4108745082832114049}
+  m_Layer: 0
+  m_Name: UdpCommunication
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5521222520890247813
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5329853614783867489}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4108745082832114049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5329853614783867489}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350958ab2f32018438961c93c45e17ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  autoOpen: 0
+  maxMessageBytes: 4194304
+  maxPeers: 32
+  maxPendingMessages: 128
+  maxBufferedMiB: 32
+  maxQueuedEvents: 1024
+  maxQueuedReceiveMiB: 32
+  maxDispatchPerFrame: 128
+  connectTimeoutMs: 10000
+  sendTimeoutMs: 15000
+  receiveTimeoutMs: 0
+  bindAddress: 0.0.0.0
+  localPort: 19000
+  destinations: []
+  reuseAddress: 0
+  enableBroadcast: 0
+  enableMulticast: 0
+  multicastGroups: []
+  multicastInterface: 0.0.0.0
+  multicastTtl: 1
+  multicastLoopback: 1
+  holdAndroidMulticastLock: 1
+  datagramBytes: 1200
+  maxDatagramsPerSecond: 1000
+  maxDatagramsPerTick: 64
+  retryMilliseconds: 300
+  maxRetries: 6
+  reassemblyTimeoutMs: 15000
+  peerIdleTimeoutMs: 120000

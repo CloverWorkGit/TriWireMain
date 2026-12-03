@@ -1,0 +1,11 @@
+Tests~/bin/
+Tests~/obj/
+Tests~/.dotnet/
+Distribution~/
+Tests~/UnityValidationProject/
+Tests~/UnityValidation.log
+Tests~/UnityValidation.result
+Tests~/UnityImport.log
+Tests~/UnityImport.result
+Tests~/UnityImportProject/
+Tests~/UnityFinalImportProject/
